@@ -1,52 +1,87 @@
 <h1 align="center">Hi 👋, I'm Rahul Dhakar</h1>
-<h3 align="center">Full Stack Developer | Problem Solver | Tech Enthusiast</h3>
+<h3 align="center">🚀 Full Stack Developer | MERN Stack | Problem Solver</h3>
 
 ---
 
-## 🚀 About Me
-
-- 💻 Full Stack Developer focused on scalable web applications  
-- 🧠 Strong in Data Structures & Problem Solving  
+## 👨‍💻 About Me
+- 💻 Building scalable full-stack web applications  
+- ⚡ Strong in Data Structures & Problem Solving  
 - ☁️ Exploring Cloud & DevOps  
-- 🔥 2+ years consistent coding & self-learning  
-- 🎯 Goal: Build impactful software & grow as a Software Engineer  
+- 🔥 2+ years of consistent coding  
+- 🎯 Goal: Become a top-tier Software Engineer  
 
 ---
 
 ## 🛠 Tech Stack
 
-### Frontend
-`HTML` `CSS` `JavaScript` `React`
+### 💡 Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,python,html,css" />
+</p>
 
-### Backend
-`Node.js` `Express.js`
+### 🎨 Frontend
+<p>
+  <img src="https://skillicons.dev/icons?i=react,tailwind" />
+</p>
 
-### Database
-`MongoDB` `MySQL`
+### ⚙️ Backend
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
 
-### Tools & Cloud
-`Git` `GitHub` `AWS EC2`
+### 🗄️ Database
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
+</p>
+
+### 🧰 Tools & DevOps
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,aws" />
+</p>
 
 ---
 
-## 📌 Featured Work
+## 🚀 Projects
 
-- 🔹 Full Stack Web Applications  
-- 🔹 REST APIs  
-- 🔹 Responsive UI Projects  
-- 🔹 Problem Solving & DSA Practice  
+### 🔹 StyleSync (E-Commerce Platform)
+- Full-stack app with buyer/seller workflows  
+- Auth, cart, order management  
+- MERN + Tailwind  
+
+🔗 <a href="https://stylesync-store.vercel.app/">Live Demo</a>  
+💻 <a href="https://github.com/BULLET7878/Stylesync.git">GitHub Repo</a>
 
 ---
 
+### 🔹 Portfolio Website
+- Responsive & SEO-optimized portfolio  
+- Clean UI & fast performance  
 
+🔗 <a href="https://rahuldhakad.vercel.app">Live</a>  
+💻 <a href="https://github.com/BULLET7878/PROTFOLIO">GitHub Repo</a>
+
+---
+
+## 🏆 Achievements
+- 🚀 Smart India Hackathon 2024  
+- 🎓 AI For Everyone – DeepLearning.AI  
+
+---
 
 ## 📫 Connect With Me
 
-- 🔗 LinkedIn: https://www.linkedin.com/in/rahuldhakad0907/
-- 🌐 Portfolio: https://rahuldhakadportfolio.netlify.app/contact
-- 📧 Email: rahuldhakarmm@gmail.com
+<p align="center">
+  <a href="https://www.linkedin.com/in/rahuldhakad0907">
+    <img src="https://skillicons.dev/icons?i=linkedin" height="40"/>
+  </a>
+  <a href="https://github.com/BULLET7878">
+    <img src="https://skillicons.dev/icons?i=github" height="40"/>
+  </a>
+  <a href="https://rahuldhakad.vercel.app">
+    <img src="https://img.icons8.com/fluency/48/domain.png" height="40"/>
+  </a>
+</p>
 
 ---
 
-
-  ⚡ "Consistency beats motivation."
+⭐ *Consistency beats motivation.*
